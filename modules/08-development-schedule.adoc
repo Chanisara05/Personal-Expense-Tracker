@@ -1,0 +1,9 @@
+== 8. กำหนดการพัฒนา
+
+การพัฒนาแบ่งออกเป็นรอบ (Sprints) ตามโครงสร้าง Agile / Scrum:
+
+* *Sprint 0:* เตรียมโครงสร้างโปรเจค (React + TypeScript + Vite) และติดตั้ง Dependencies ปรับแต่ง Tailwind CSS
+* *Sprint 1:* พัฒนาส่วน UI โครงสร้างหน้าเว็บ (Dashboard, Navbar, Modal Form) และสร้าง State Management (Zustand)
+* *Sprint 2:* พัฒนาฟังก์ชัน CRUD ระบบบันทึก แก้ไข ลบ และเชื่อมต่อระบบจัดเก็บข้อมูล
+* *Sprint 3:* พัฒนาส่วนแสดงผลกราฟสถิติ (Recharts) และสรุปรายงานยอดรวม
+* *Sprint 4:* ทดสอบระบบ (Testing), ปรับปรุง UI/UX บนหน้าจอมือถือ และเตรียมส่งมอบงาน

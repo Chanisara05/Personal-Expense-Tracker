@@ -1,0 +1,14 @@
+== 5. โครงสร้างข้อมูล
+
+ระบบใช้โครงสร้างข้อมูลหลักสำหรับเก็บรายการ (Transaction Entity) ดังนี้:
+
+[cols="^,^,^", options="header"]
+|===
+| ชื่อฟิลด์ | ชนิดข้อมูล | คำอธิบาย
+| `id` | UUID / String | รหัสเฉพาะของรายการ (Primary Key)
+| `date` | Date / String | วันที่เกิดรายการ (รูปแบบ YYYY-MM-DD)
+| `type` | String | ประเภทรายการ (`income` หรือ `expense`)
+| `category` | String | หมวดหมู่การใช้จ่าย (เช่น Food, Transport, Salary)
+| `amount` | Number | จำนวนเงิน (ตัวเลขทศนิยม 2 ตำแหน่ง)
+| `note` | String | ข้อความบันทึกเพิ่มเติม (ระบุหรือไม่ก็ได้)
+|===

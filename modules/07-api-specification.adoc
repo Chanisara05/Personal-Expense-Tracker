@@ -1,0 +1,11 @@
+== 7. API Specification
+
+[NOTE]
+====
+*หมายเหตุ: สำหรับเวอร์ชันเริ่มต้นที่ใช้ Local Storage อาจยังไม่เรียกใช้ API แต่หากเชื่อมต่อ Backend จะใช้โครงสร้าง RESTful API ดังนี้:*
+====
+
+* *GET `/api/transactions`* — ดึงข้อมูลรายการทั้งหมด (รองรับ Query Params: `?month=YYYY-MM`)
+* *POST `/api/transactions`* — สร้างรายการใหม่ (Request Body: JSON ของ Transaction Entity)
+* *PUT `/api/transactions/:id`* — แก้ไขข้อมูลรายการตาม ID
+* *DELETE `/api/transactions/:id`* — ลบรายการตาม ID

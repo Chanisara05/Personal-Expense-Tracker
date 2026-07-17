@@ -1,0 +1,25 @@
+flowchart TD
+    User(["ผู้ใช้งานทั่วไป (General User)"])
+
+    subgraph TM["การจัดการรายการทางการเงิน"]
+        UC1["เพิ่มรายการรายรับ/รายจ่าย"]
+        UC2["ดูรายการทั้งหมด"]
+        UC3["แก้ไขรายการ"]
+        UC4["ลบรายการ"]
+    end
+
+    subgraph DA["การแสดงผลและสรุปยอด"]
+        UC5["ดู Dashboard<br/>ยอดคงเหลือ / รายรับ / รายจ่าย"]
+        UC6["กรองข้อมูลสถิติ<br/>ตามเดือนหรือหมวดหมู่"]
+    end
+
+    User --> UC1
+    User --> UC2
+    User --> UC3
+    User --> UC4
+    User --> UC5
+    User --> UC6
+
+    UC3 -.->|extends| UC2
+    UC4 -.->|extends| UC2
+    UC6 -.->|extends| UC5
